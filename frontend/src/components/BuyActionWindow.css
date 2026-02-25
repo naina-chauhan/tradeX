@@ -1,0 +1,73 @@
+.container {
+  width: 450px;
+  background: white;
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  border-radius: 12px;
+  border: 2px solid #e8e8e8;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.container .header {
+  background: linear-gradient(135deg, #1a1a2e, #0f0f1e);
+  padding: 1.25rem 1.5rem;
+  border-radius: 12px 12px 0 0;
+}
+
+.header h3 { color: white; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; }
+
+.regular-order { padding: 1.5rem; background: white; }
+
+.inputs { display: flex; gap: 1rem; margin: 1.5rem 0; }
+
+.inputs fieldset {
+  flex: 1;
+  border: 2px solid #e8e8e8;
+  border-radius: 8px;
+  background: #faf8f3;
+  transition: border 0.3s;
+}
+
+.inputs fieldset:focus-within { border-color: #1a1a2e; }
+
+.inputs fieldset legend { margin-left: 0.75rem; font-size: 0.75rem; padding: 0 0.5rem; color: #6c757d; font-weight: 600; }
+
+.inputs fieldset input {
+  border: none;
+  width: 100%;
+  min-height: 45px;
+  padding: 0 1rem;
+  font-size: 1.1rem;
+  background: transparent;
+  color: #1a1a2e;
+  font-weight: 700;
+}
+
+.inputs fieldset input:focus { outline: none; }
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem;
+  background: #faf8f3;
+  border-radius: 0 0 12px 12px;
+  border-top: 2px solid #e8e8e8;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.btn-blue { background: #1a1a2e; color: white; }
+.btn-blue:hover { background: #0f0f1e; transform: translateY(-3px); }
+.btn-grey { background: white; color: #1a1a2e; border: 2px solid #e8e8e8; }
